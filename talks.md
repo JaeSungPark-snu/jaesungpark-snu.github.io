@@ -6,12 +6,12 @@ permalink: /talks/
 
 ## Upcoming
 
-### Interactions of Statistics and Geometry III (ISAG III)
+### Complex-Valued One-Factor Model and its Application to ENDOR Spectroscopy
 
-Hausdorff Research Institute for Mathematics, Bonn, Germany · December 9, 2026.  
-Scheduled talk, 10:30–11:20 CET. Topic: complex-valued one-factor models and ENDOR spectroscopy. Final title to be announced.
+Interactions of Statistics and Geometry III (ISAG III), Hausdorff Research Institute for Mathematics.  
+Lipschitz-Saal, Endenicher Allee 60, Bonn, Germany · **December 9, 2026, 10:30–11:20 CET** (50-minute talk).
 
-[Conference](https://www.mathematics.uni-bonn.de/him/programs/current-trimester-program/current) · [Schedule](https://www.mathematics.uni-bonn.de/him/assets/2026/schedule_conference_3-dtp2026.pdf)
+[Conference](https://www.mathematics.uni-bonn.de/him/programs/current-trimester-program/current) · [Schedule](https://www.mathematics.uni-bonn.de/him/assets/2026/schedule_conference_3-dtp2026-1.pdf) · [Abstract (p. 5)](https://www.mathematics.uni-bonn.de/him/assets/2026/abstracts_conference_3-dtp2026.pdf#page=5)
 
 ## 2026
 
@@ -76,7 +76,7 @@ Seoul National University, Seoul, South Korea · June 23–25, 2022 (conference 
 - NRC Asia 발표 제목은 이전 연구활동 정리에 근거합니다.
   공개 프로그램에는 개별 신진연구자 발표 제목이 없으므로,
   실제 제출 제목과 다르면 수정하세요. 발표 유형은 아직 입력하지 않았습니다.
-- ISAG III는 2026-11-25 기준 예정 발표이며 공식 일정의 제목은 TBA입니다.
+- ISAG III는 2026-11-30 기준 공식 발표 제목, 일정, 초록 PDF를 반영했습니다.
   발표를 마친 뒤 Upcoming 항목을 2026 목록으로 옮기세요.
 - 슬라이드나 포스터 PDF는 assets/files/에 올리고 각 항목에 링크를 추가할 수 있습니다.
 -->

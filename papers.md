@@ -20,14 +20,18 @@ Kipoong Kim, **Jaesung Park**, and Sungkyu Jung.
 
 [Journal](https://doi.org/10.1016/j.csda.2024.107989) · [Code](https://github.com/statpng/CompositionalPCA)
 
-## Work in progress
+## Preprints
 
 ### Complex-Valued One-Factor Model and its Application to ENDOR Spectroscopy
 
 **Jaesung Park**, Sungkyu Jung, and Yvo Pokern.  
-*Manuscript in preparation.*
+*arXiv:2611.38937* (stat.ME), November 2026.
+
+[arXiv](https://arxiv.org/abs/2611.38937) · [PDF](https://arxiv.org/pdf/2611.38937)
 
 Estimation and inference for a common complex signal under phase and amplitude variation and anisotropic measurement noise, with applications to ENDOR spectroscopy.
+
+## Work in progress
 
 ### Wasserstein-Quantile PCA
 
@@ -56,5 +60,5 @@ Fréchet estimation and regression with cost functions learned from data, includ
 - 이 두 항목의 공저자 명단과 순서는 아직 확정하여 입력하지 않았습니다.
 - random cost function의 일반 이론은 현재 complex factor model 원고에 포함되므로,
   별도의 완성 원고로 중복 기재하지 않았습니다.
-- 공개한 원고가 생기면 해당 항목에 arXiv 또는 PDF 링크를 추가하세요.
+- 앞으로 공개하는 원고는 Preprints로 옮기고 arXiv 및 PDF 링크를 추가하세요.
 -->

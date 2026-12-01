@@ -20,8 +20,7 @@ and complex-valued factor models.
 - Complex-valued data and signal analysis
 - Shape and compositional data analysis
 
-<!-- 아래 예시의 주석을 제거하고 내용을 수정하면 News를 추가할 수 있습니다.
 ## News
 
-- **Month Year.** Write a short update here.
--->
+- **November 2026.** Our preprint, [*Complex-Valued One-Factor Model and its Application to ENDOR Spectroscopy*](https://arxiv.org/abs/2611.38937), is now available on arXiv ([PDF](https://arxiv.org/pdf/2611.38937)).
+

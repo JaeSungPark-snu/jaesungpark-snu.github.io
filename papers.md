@@ -29,8 +29,6 @@ Kipoong Kim, **Jaesung Park**, and Sungkyu Jung.
 
 [arXiv](https://arxiv.org/abs/2611.38937) · [PDF](https://arxiv.org/pdf/2611.38937)
 
-Estimation and inference for a common complex signal under phase and amplitude variation and anisotropic measurement noise, with applications to ENDOR spectroscopy.
-
 ## Work in progress
 
 ### Wasserstein-Quantile PCA

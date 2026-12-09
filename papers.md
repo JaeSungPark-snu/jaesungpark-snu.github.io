@@ -24,7 +24,7 @@ Kipoong Kim, **Jaesung Park**, and Sungkyu Jung.
 
 ### Complex-Valued One-Factor Model and its Application to ENDOR Spectroscopy
 
-**Jaesung Park**, Sungkyu Jung, and Yvo Pokern.  
+**Jaesung Park**, Sungkyu Jung, Yvo Pokern, and Stephan F. Huckemann.  
 *arXiv:2611.38937* (stat.ME), November 2026.
 
 [arXiv](https://arxiv.org/abs/2611.38937) · [PDF](https://arxiv.org/pdf/2611.38937)

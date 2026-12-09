@@ -4,7 +4,7 @@ title: Talks
 permalink: /talks/
 ---
 
-## Upcoming
+## 2026
 
 ### Complex-Valued One-Factor Model and its Application to ENDOR Spectroscopy
 
@@ -12,8 +12,6 @@ Interactions of Statistics and Geometry III (ISAG III), Hausdorff Research Insti
 Lipschitz-Saal, Endenicher Allee 60, Bonn, Germany · **December 9, 2026, 10:30–11:20 CET** (50-minute talk).
 
 [Conference](https://www.mathematics.uni-bonn.de/him/programs/current-trimester-program/current) · [Schedule](https://www.mathematics.uni-bonn.de/him/assets/2026/schedule_conference_3-dtp2026.pdf#page=2) · [Abstract (p. 5)](https://www.mathematics.uni-bonn.de/him/assets/2026/abstracts_conference_3-dtp2026.pdf#page=5)
-
-## 2026
 
 ### Generalized Fréchet Means with Random Minimizing Domains and Random Cost Functions
 
@@ -76,7 +74,6 @@ Seoul National University, Seoul, South Korea · June 23–25, 2022 (conference 
 - NRC Asia 발표 제목은 이전 연구활동 정리에 근거합니다.
   공개 프로그램에는 개별 신진연구자 발표 제목이 없으므로,
   실제 제출 제목과 다르면 수정하세요. 발표 유형은 아직 입력하지 않았습니다.
-- ISAG III는 2026-12-01 기준 공식 발표 제목, 공식 홈페이지의 일정 PDF 및 초록 PDF를 반영했습니다.
-  발표를 마친 뒤 Upcoming 항목을 2026 목록으로 옮기세요.
+- ISAG III 발표는 2026-12-09 완료되어 2026년 발표 목록에 반영했습니다. 일정 및 초록 링크는 유지합니다.
 - 슬라이드나 포스터 PDF는 assets/files/에 올리고 각 항목에 링크를 추가할 수 있습니다.
 -->

@@ -22,7 +22,7 @@ and complex-valued factor models.
 
 ## News
 
-- **December 2026.** I will present [*Complex-Valued One-Factor Model and its Application to ENDOR Spectroscopy*]({{ '/talks/' | relative_url }}) at [Interactions of Statistics and Geometry III (ISAG III)](https://www.mathematics.uni-bonn.de/him/programs/current-trimester-program/current), Bonn, on December 9, 2026 (10:30–11:20 CET). [Schedule](https://www.mathematics.uni-bonn.de/him/assets/2026/schedule_conference_3-dtp2026.pdf#page=2) · [Abstract](https://www.mathematics.uni-bonn.de/him/assets/2026/abstracts_conference_3-dtp2026.pdf#page=5).
+- **December 2026.** I presented [*Complex-Valued One-Factor Model and its Application to ENDOR Spectroscopy*]({{ '/talks/' | relative_url }}) at [Interactions of Statistics and Geometry III (ISAG III)](https://www.mathematics.uni-bonn.de/him/programs/current-trimester-program/current), Bonn, on December 9, 2026 (10:30–11:20 CET). [Schedule](https://www.mathematics.uni-bonn.de/him/assets/2026/schedule_conference_3-dtp2026.pdf#page=2) · [Abstract](https://www.mathematics.uni-bonn.de/him/assets/2026/abstracts_conference_3-dtp2026.pdf#page=5).
 
 - **November 2026.** Our preprint, [*Complex-Valued One-Factor Model and its Application to ENDOR Spectroscopy*](https://arxiv.org/abs/2611.38937), is now available on arXiv ([PDF](https://arxiv.org/pdf/2611.38937)).
 
